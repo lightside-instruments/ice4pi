@@ -1,0 +1,11 @@
+(footprint "EQ6_X19"
+  (version 20241229) (generator "pcbnew")
+  (layer "F.Cu")
+  (descr "EQ.6 HW07 X19 - estimated edge contacts. Key slots on board Edge.Cuts. Verify before fabrication.")
+  (property "Reference" "REF**" (at -2.5 7.6 0) (layer "F.SilkS")  (effects (font (size 1.1 1.1) (thickness 0.2))))
+  (property "Value" "EQ6_X19" (at -2.5 10 0) (layer "F.Fab") (hide yes) (effects (font (size 1 1) (thickness 0.15))))
+  (attr through_hole)
+  (pad "3" thru_hole rect (at 0 5.35) (size 1.5 6) (drill 0.9 (offset 0 -2.2)) (layers "*.Cu" "*.Mask") )
+  (pad "2" thru_hole rect (at -2.5 5.35) (size 1.5 6) (drill 0.9 (offset 0 -2.2)) (layers "*.Cu" "*.Mask") )
+  (pad "1" thru_hole rect (at -5 5.35) (size 1.5 6) (drill 0.9 (offset 0 -2.2)) (layers "*.Cu" "*.Mask") )
+)
