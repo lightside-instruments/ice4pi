@@ -1,4 +1,11 @@
-ice4pi (2.4.6) UNRELEASED; urgency=medium
+ice4pi (2.4.7) trixie; urgency=medium
+
+  * 0.03 mm adjustment of J2 position to perfectli center between the Raspberry Pi mounting holes.
+  * Aligned the nearby tracks to a 0.001 mm grid and removed two redundant segments.
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Mon, 28 Dec 2026 23:25:46 +0100
+
+ice4pi (2.4.6) trixie; urgency=medium
 
   * Updated to KiCAD 9
 
