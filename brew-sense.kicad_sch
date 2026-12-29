@@ -1,0 +1,15 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "27a50db1-76fc-5825-ba88-8c62309517ea")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Brew current and lighting control") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "13    Brew current and lighting control" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "3dce02a5-77df-518e-8ccb-a030fe5d7790"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "bc87bbc8-49c5-5057-a76c-d750e16996cd"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (embedded_fonts no)
+)

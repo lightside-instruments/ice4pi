@@ -1,0 +1,189 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "741059fa-5e31-5ad8-97aa-24d368512611")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Grinder motor") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_3P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_3P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_3P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_3P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "10    Grinder motor" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "c6f8c8f2-5de9-5e3c-bce2-fd886509fcc6"))
+ (text "X12    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "5a58bd54-3e57-5888-a473-313b5e014c14"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_3P")
+		(at 53.340 121.920 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "e1142800-b661-528e-bfbb-d9e56bf17ab8")
+		(property "Reference" "X12" (at 53.340 116.840 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Grinder motor" (at 53.340 132.080 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P5mm_03_TwoPegs" (at 53.340 121.920 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 53.340 121.920 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "e071020f-95d4-5fc6-a665-7846b62ce6fa"))
+		(pin "2" (uuid "be77a077-ee28-5e3b-bbd2-11812d5a4020"))
+		(pin "3" (uuid "564a6d1c-0e69-5bf6-91ae-268ad2a8c3a5"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/512382e7-2f67-5d39-aa36-2732bcea4e6a" (reference "X12") (unit 1))))
+	)
+ (no_connect (at 58.420 121.920) (uuid "e28b2b57-1e86-5978-846d-285de5f7f35b"))
+ (no_connect (at 58.420 124.460) (uuid "d5123369-e40d-52c8-b448-e9dfb9a40ac4"))
+ (no_connect (at 58.420 127.000) (uuid "30d78347-c223-55dd-9a48-7572f641ed0e"))
+ (embedded_fonts no)
+)

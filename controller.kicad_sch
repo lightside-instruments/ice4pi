@@ -1,0 +1,14 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "2b46a78c-1a20-545b-ac4a-7634d6957fe2")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Renesas controller") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "21    Renesas controller" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "93cbd834-d4a7-5488-8c52-aca18d8a0124"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.5 1.5) ) (justify left)) (uuid "80862e9d-0280-522a-a8bd-8808614d767d"))
+ (embedded_fonts no)
+)

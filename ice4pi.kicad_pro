@@ -497,6 +497,42 @@
       },
       {
         "bus_width": 12,
+        "clearance": 6.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Earth",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 4,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.6,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 3.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Line",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 2,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.4,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
         "clearance": 0.2,
         "diff_pair_gap": 0.25,
         "diff_pair_via_gap": 0.25,
@@ -512,6 +548,42 @@
         "via_diameter": 0.8,
         "via_drill": 0.4,
         "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 3.0,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Rectified",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 3,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.0,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
+      },
+      {
+        "bus_width": 12,
+        "clearance": 0.2,
+        "diff_pair_gap": 0.25,
+        "diff_pair_via_gap": 0.25,
+        "diff_pair_width": 0.2,
+        "line_style": 0,
+        "microvia_diameter": 0.3,
+        "microvia_drill": 0.1,
+        "name": "Supply",
+        "pcb_color": "rgba(0, 0, 0, 0.000)",
+        "priority": 5,
+        "schematic_color": "rgba(0, 0, 0, 0.000)",
+        "track_width": 1.2,
+        "via_diameter": 0.8,
+        "via_drill": 0.4,
+        "wire_width": 6
       }
     ],
     "meta": {
@@ -519,7 +591,76 @@
     },
     "net_colors": null,
     "netclass_assignments": null,
-    "netclass_patterns": []
+    "netclass_patterns": [
+      {
+        "netclass": "Line",
+        "pattern": "/line/L"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/N"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/FUSED_L"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/NF"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/LF"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/RAW"
+      },
+      {
+        "netclass": "Line",
+        "pattern": "/line/NTC"
+      },
+      {
+        "netclass": "Rectified",
+        "pattern": "HV"
+      },
+      {
+        "netclass": "Rectified",
+        "pattern": "/converter/DRAIN"
+      },
+      {
+        "netclass": "Rectified",
+        "pattern": "/converter/CLAMP"
+      },
+      {
+        "netclass": "Rectified",
+        "pattern": "/feedback/BIAS"
+      },
+      {
+        "netclass": "Earth",
+        "pattern": "/line/PE"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "5V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "12V"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/converter/SEC5"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "/converter/SEC12"
+      },
+      {
+        "netclass": "Supply",
+        "pattern": "GND"
+      }
+    ]
   },
   "pcbnew": {
     "last_paths": {

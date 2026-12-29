@@ -1,0 +1,791 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "61384995-5a29-562a-a626-c36b4dc057cd")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Converter regulation") (company "coffeemachine4pi"))
+ (lib_symbols
+	(symbol "ice4pi:HW07_AK"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "D"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "HW07_AK"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "HW07_AK_0_1"
+			(rectangle
+				(start -3.81 2.54)
+				(end 3.81 -2.54)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "HW07_AK_1_1"
+			(pin passive line
+				(at -6.35 1.27 0)
+				(length 2.54)
+				(name "A"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -1.27 0)
+				(length 2.54)
+				(name "NC"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 6.35 1.27 180)
+				(length 2.54)
+				(name "K"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "ice4pi:HW07_BJT"
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "Q"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "HW07_BJT"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "HW07_BJT_0_1"
+			(rectangle
+				(start -3.81 2.54)
+				(end 3.81 -2.54)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type background)
+				)
+			)
+		)
+		(symbol "HW07_BJT_1_1"
+			(pin passive line
+				(at -6.35 1.27 0)
+				(length 2.54)
+				(name "B"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at -6.35 -1.27 0)
+				(length 2.54)
+				(name "E"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 6.35 1.27 180)
+				(length 2.54)
+				(name "C"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+				(number "3"
+					(effects
+						(font
+							(size 0.8128 0.8128)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "ice4pi:HW07_C_C_2"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "C"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "HW07_C_C_2"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "HW07_C_C_2_0_1"
+			(polyline
+				(pts
+					(xy -2.54 0) (xy -0.508 0)
+				)
+				(stroke
+					(width 0.2032)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy -0.508 -1.651) (xy -0.508 1.651)
+				)
+				(stroke
+					(width 0.381)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 0) (xy 2.54 0)
+				)
+				(stroke
+					(width 0.2032)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+			(polyline
+				(pts
+					(xy 0.508 -1.651) (xy 0.508 1.651)
+				)
+				(stroke
+					(width 0.381)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "HW07_C_C_2_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+	(symbol "ice4pi:HW07_R_R_2"
+		(pin_names
+			(offset 0)
+			(hide yes)
+		)
+		(exclude_from_sim no)
+		(in_bom yes)
+		(on_board yes)
+		(property "Reference" "R"
+			(at 0 3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Value" "HW07_R_R_2"
+			(at 0 -3.81 0)
+			(effects
+				(font
+					(size 1.143 1.143)
+				)
+			)
+		)
+		(property "Footprint" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Datasheet" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(property "Description" ""
+			(at 0 0 0)
+			(effects
+				(font
+					(size 1.27 1.27)
+				)
+				(hide yes)
+			)
+		)
+		(symbol "HW07_R_R_2_0_1"
+			(rectangle
+				(start -2.54 0.889)
+				(end 2.54 -0.889)
+				(stroke
+					(width 0.254)
+					(type solid)
+				)
+				(fill
+					(type none)
+				)
+			)
+		)
+		(symbol "HW07_R_R_2_1_1"
+			(pin passive line
+				(at -5.08 0 0)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "1"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+			(pin passive line
+				(at 5.08 0 180)
+				(length 2.54)
+				(name "~"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+				(number "2"
+					(effects
+						(font
+							(size 0.762 0.762)
+						)
+					)
+				)
+			)
+		)
+		(embedded_fonts no)
+	)
+)
+ (text "06    Converter regulation" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "e41e36d9-e6b5-53df-b971-68927f4b8d04"))
+ (text "IC10     •     Voltage monitor, control compensation and feedback" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "006aaaee-3d1a-58ae-9aa5-ce8d495cbb42"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (text "01    Voltage monitor" (exclude_from_sim no) (at 20.320 40.640 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left)) (uuid "feb53fee-6cdc-5d84-b2de-a8f0950bc188"))
+ (text "02    Control loop" (exclude_from_sim no) (at 20.320 101.600 0) (effects (font (size 1.85 1.85) (bold yes)) (justify left)) (uuid "6e2b1c31-d6c4-5ecb-beea-94b0faf19dea"))
+ (text "VS and CTL return to IC10 on sheet 05." (exclude_from_sim no) (at 20.320 177.800 0) (effects (font (size 1.4 1.4) ) (justify left)) (uuid "c48dd86c-105b-545f-9963-89c47471fb6c"))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 50.800 58.420 180) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "ce83607c-0091-59fd-ad9e-6ab47ae7131a")
+  (property "Reference" "R104" (at 50.800 54.229 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "2M" (at 50.800 62.611 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 50.800 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 50.800 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 50.800 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 50.800 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "5e9f556f-ef46-5a5b-b06f-785158a1bb96"))
+  (pin "2" (uuid "cde1e52e-dc13-5a3f-9e05-be05b1cfa187"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R104") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 91.440 58.420 180) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "3cd3aa52-8afa-533f-aae0-2b0120c77de0")
+  (property "Reference" "R103" (at 91.440 54.229 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "2M" (at 91.440 62.611 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_1206_3216Metric" (at 91.440 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 91.440 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 91.440 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 91.440 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "9b1de0f8-7ad7-5e38-b78d-b8851959aff9"))
+  (pin "2" (uuid "356c2a80-20eb-5261-a597-a9406c37a980"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R103") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_C_C_2") (at 124.460 72.390 270) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "57ce91fb-f186-555e-9521-2ac808c6be9e")
+  (property "Reference" "C63" (at 128.143 70.993 90) (effects (font (size 1.5 1.5)) (justify left) ))
+  (property "Value" "1n" (at 128.143 73.787 90) (effects (font (size 1.25 1.25)) (justify left) ))
+  (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 124.460 72.390 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 124.460 72.390 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 124.460 72.390 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 124.460 72.390 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "f7703c25-8654-57af-be68-2b5f1226a705"))
+  (pin "2" (uuid "9ded75e7-331d-5231-8c7b-1e4190dcc38a"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "C63") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 162.560 58.420 180) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "1610f32b-e6e2-53dd-ac79-95e6dd495de2")
+  (property "Reference" "R105" (at 162.560 54.229 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "5.11k" (at 162.560 62.611 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 162.560 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 162.560 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 162.560 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 162.560 58.420 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "a69697b6-69aa-563d-8794-895bef9f018d"))
+  (pin "2" (uuid "575dfca1-c242-5541-8893-0b04f90ff586"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R105") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_AK") (at 200.660 59.690 0) (mirror y) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "b4177000-d86a-5dc8-8e1e-873f99699932")
+  (property "Reference" "D10" (at 200.660 54.229 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BAS19LT1" (at 200.660 65.151 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 200.660 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 200.660 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 200.660 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 200.660 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "a3041239-cbda-50e9-9bf6-ae139e404f55"))
+  (pin "2" (uuid "701d5e23-4ba7-5f46-bd96-4c058cafa644"))
+  (pin "3" (uuid "99c8cd5b-00b3-5f74-9945-daa74a09a00c"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "D10") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_AK") (at 241.300 59.690 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "4eb0f54b-44f7-53f6-b938-8493268000b0")
+  (property "Reference" "D9" (at 241.300 54.229 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BZX84-B20" (at 241.300 65.151 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 241.300 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 241.300 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 241.300 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 241.300 59.690 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "d39785b3-cba7-5990-9a5e-a7d18b5eaf70"))
+  (pin "2" (uuid "b87e9738-c9de-56b9-9dc0-97aff99adea9"))
+  (pin "3" (uuid "2846a275-9ddf-545b-8ac8-c506b26965f3"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "D9") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 71.120 124.460 270) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "9a42daa1-4d84-502d-8439-d393875ee3ec")
+  (property "Reference" "R54" (at 74.803 123.063 90) (effects (font (size 1.5 1.5)) (justify left) ))
+  (property "Value" "6.8" (at 74.803 125.857 90) (effects (font (size 1.25 1.25)) (justify left) ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 71.120 124.460 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 71.120 124.460 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 71.120 124.460 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 71.120 124.460 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "0862fe8c-2df5-5cb0-b234-e23a209cd728"))
+  (pin "2" (uuid "417a0be1-f410-5d16-8a10-79222d0f936e"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R54") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_C_C_2") (at 71.120 147.320 270) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "93042282-524b-569b-9709-b22d297dc63a")
+  (property "Reference" "C24" (at 74.803 145.923 90) (effects (font (size 1.5 1.5)) (justify left) ))
+  (property "Value" "47u 35V" (at 74.803 148.717 90) (effects (font (size 1.25 1.25)) (justify left) ))
+  (property "Footprint" "Capacitor_THT:CP_Radial_D5.0mm_P2.00mm" (at 71.120 147.320 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 71.120 147.320 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 71.120 147.320 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 71.120 147.320 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "60a4eeb8-ce2b-5a6f-96a7-b167b4f3f654"))
+  (pin "2" (uuid "e28a3d1b-93ec-5acd-b788-927f023895bc"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "C24") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_C_C_2") (at 40.640 135.890 270) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "b02bbb5c-31e7-5cab-b862-eb371c3d8e22")
+  (property "Reference" "C62" (at 44.323 134.493 90) (effects (font (size 1.5 1.5)) (justify left) ))
+  (property "Value" "100n" (at 44.323 137.287 90) (effects (font (size 1.25 1.25)) (justify left) ))
+  (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 40.640 135.890 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 40.640 135.890 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 40.640 135.890 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 40.640 135.890 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "67407b9d-472b-5171-9fb0-7f275ebc737d"))
+  (pin "2" (uuid "19967373-d930-57b7-9335-0bf490bd3c69"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "C62") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 99.060 111.760 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "345ce34d-f9e1-5476-b902-416143262d46")
+  (property "Reference" "R69" (at 99.060 107.569 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "680" (at 99.060 115.951 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 99.060 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 99.060 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 99.060 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 99.060 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "d0c3e552-91c4-5fc3-a426-a4c91f66e2de"))
+  (pin "2" (uuid "02c39477-4d62-5535-b605-be221f324f13"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R69") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_AK") (at 129.540 113.030 0) (mirror y) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "9f204cb2-7168-5e44-8f26-f4d418759be2")
+  (property "Reference" "D4" (at 129.540 107.569 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BAS19LT1" (at 129.540 118.491 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 129.540 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 129.540 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 129.540 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 129.540 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "ed0a5324-0ae7-500d-bbad-d8ee16f83f37"))
+  (pin "2" (uuid "8bad686a-5b3c-537a-ac9a-c4f9204f3ba6"))
+  (pin "3" (uuid "35a7338b-49f5-523b-a4d0-b866e646a345"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "D4") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_BJT") (at 165.100 113.030 0) (mirror y) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "c7e561f8-9910-56f6-8062-58a13f2fe82f")
+  (property "Reference" "Q5" (at 165.100 107.569 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BC856B" (at 165.100 118.491 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 165.100 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 165.100 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 165.100 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 165.100 113.030 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "1ae64d6f-4673-5e07-8c61-c7aaf84d6665"))
+  (pin "2" (uuid "adedcb62-50fc-5b73-b08d-10d14d764fea"))
+  (pin "3" (uuid "35fbe382-f205-5440-84ca-f168825ff218"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "Q5") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 190.500 121.920 90) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "373c7728-63d0-5427-9c7a-b3f6377bf2a3")
+  (property "Reference" "R71" (at 194.183 120.523 90) (effects (font (size 1.5 1.5)) (justify right) ))
+  (property "Value" "220" (at 194.183 123.317 90) (effects (font (size 1.25 1.25)) (justify right) ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 190.500 121.920 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 190.500 121.920 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 190.500 121.920 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 190.500 121.920 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "709f7c1a-371b-5aa3-9051-02913b39b4e0"))
+  (pin "2" (uuid "562714a0-7d53-55e0-877c-3d75ee2ce9de"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R71") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 210.820 111.760 0) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "d9c94d6f-c9d9-52e9-b43c-3e3d57dad040")
+  (property "Reference" "R70" (at 210.820 107.569 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "2.7k" (at 210.820 115.951 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 210.820 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 210.820 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 210.820 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 210.820 111.760 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "9ce1bcf7-4b95-5349-ad12-6021daddc64a"))
+  (pin "2" (uuid "f5f27555-8160-53bc-91bc-e74f804f262d"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R70") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_BJT") (at 248.920 133.350 0) (mirror y) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "e0c0ff69-b810-5802-b9d9-624cda4fa37d")
+  (property "Reference" "Q8" (at 248.920 127.889 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BC846B" (at 248.920 138.811 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 248.920 133.350 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 248.920 133.350 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 248.920 133.350 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 248.920 133.350 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "2a48b899-c2b6-5e21-bb14-bceb5404835d"))
+  (pin "2" (uuid "516ec179-51f0-5c6c-8014-e687e7ec5333"))
+  (pin "3" (uuid "dbf1c0c0-07ef-55f6-9c97-5428706f23ea"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "Q8") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 147.320 152.400 270) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "24715672-e2ac-583c-b2ae-4a7037c133dc")
+  (property "Reference" "R68" (at 151.003 151.003 90) (effects (font (size 1.5 1.5)) (justify left) ))
+  (property "Value" "68" (at 151.003 153.797 90) (effects (font (size 1.25 1.25)) (justify left) ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 147.320 152.400 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 147.320 152.400 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 147.320 152.400 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 147.320 152.400 90) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "78790743-ec11-5cd1-94af-337b282ac550"))
+  (pin "2" (uuid "b5770a86-5007-5a66-be85-d7386f5c0833"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R68") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_AK") (at 106.680 146.050 0) (mirror y) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "bda2f890-b010-58dc-968b-cf21439bcffd")
+  (property "Reference" "D3" (at 106.680 140.589 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "BZX84-C4V3" (at 106.680 151.511 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Package_TO_SOT_SMD:SOT-23" (at 106.680 146.050 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 106.680 146.050 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 106.680 146.050 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 106.680 146.050 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "c3fc4cb2-7e1d-5286-b5e8-ff437ab2e92c"))
+  (pin "2" (uuid "aff70c92-90e7-5618-bee3-85dd5c420497"))
+  (pin "3" (uuid "ae1160ec-d0de-588e-a3be-1ad6b0ff0f79"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "D3") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_C_C_2") (at 185.420 144.780 180) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "49a168e8-4126-53ab-94f9-2f2da3cb3f24")
+  (property "Reference" "C56" (at 185.420 140.589 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "C unknown" (at 185.420 148.971 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Capacitor_SMD:C_0603_1608Metric" (at 185.420 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 185.420 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "Value unknown" (at 185.420 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 185.420 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "63290e7b-6e4a-538a-a79e-06693e2b41bf"))
+  (pin "2" (uuid "4de2762d-8786-50c5-b50a-36618dc7a7da"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "C56") (unit 1)))))
+ (symbol (lib_id "ice4pi:HW07_R_R_2") (at 213.360 144.780 180) (unit 1)
+  (exclude_from_sim yes) (in_bom yes) (on_board yes) (dnp no) (uuid "ec7e0c35-7ad1-59f0-b20d-fd74e5d134d6")
+  (property "Reference" "R85" (at 213.360 140.589 0) (effects (font (size 1.5 1.5))  ))
+  (property "Value" "1k" (at 213.360 148.971 0) (effects (font (size 1.25 1.25))  ))
+  (property "Footprint" "Resistor_SMD:R_0603_1608Metric" (at 213.360 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Datasheet" "" (at 213.360 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Evidence" "CH05 candidate" (at 213.360 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (property "Placement" "Pads" (at 213.360 144.780 0) (effects (font (size 1.25 1.25))  (hide yes)))
+  (pin "1" (uuid "cda8334e-0b02-5541-96d1-fd07430dd776"))
+  (pin "2" (uuid "635c438c-2f7b-546f-94c5-4e3397529e5a"))
+  (instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/58763d78-b3f3-59ad-9093-1707041ef832" (reference "R85") (unit 1)))))
+ (wire (pts (xy 55.880 58.420) (xy 86.360 58.420)) (stroke (width 0) (type default)) (uuid "6e089679-c60a-5388-b577-e7e2e60163da"))
+ (wire (pts (xy 124.460 58.420) (xy 124.460 67.310)) (stroke (width 0) (type default)) (uuid "724084b8-586a-54bd-a884-c7b364adc407"))
+ (wire (pts (xy 124.460 58.420) (xy 157.480 58.420)) (stroke (width 0) (type default)) (uuid "22d482fd-06ae-51e4-85e3-6ed364d93429"))
+ (junction (at 124.460 58.420) (diameter 0) (color 0 0 0 0) (uuid "15f67879-8b85-5739-946d-92c914a138eb"))
+ (wire (pts (xy 124.460 77.470) (xy 124.460 86.360)) (stroke (width 0) (type default)) (uuid "9158dd37-77b8-51e7-90b4-c464fc75a197"))
+ (wire (pts (xy 96.520 58.420) (xy 124.460 58.420)) (stroke (width 0) (type default)) (uuid "cc2ad8d1-d8ff-50bd-9a12-a31d44a632a8"))
+ (wire (pts (xy 124.460 45.720) (xy 124.460 58.420)) (stroke (width 0) (type default)) (uuid "8e5459a8-da45-5bae-889b-47cae5e12c64"))
+ (wire (pts (xy 124.460 45.720) (xy 132.080 45.720)) (stroke (width 0) (type default)) (uuid "f90dfb7b-9d13-539d-bc45-60a94391553d"))
+ (wire (pts (xy 167.640 58.420) (xy 194.310 58.420)) (stroke (width 0) (type default)) (uuid "bc31d51d-f4ff-58fe-94f6-cc80f3e537d1"))
+ (wire (pts (xy 207.010 58.420) (xy 234.950 58.420)) (stroke (width 0) (type default)) (uuid "80e2ffd0-9a4b-5133-a591-a6905e0a5642"))
+ (wire (pts (xy 71.120 129.540) (xy 71.120 142.240)) (stroke (width 0) (type default)) (uuid "0af9fb51-5b8f-5f3d-89e4-3adddf208249"))
+ (wire (pts (xy 40.640 111.760) (xy 40.640 130.810)) (stroke (width 0) (type default)) (uuid "5c00072a-c0b9-5d33-bf06-f9f93cfb5bed"))
+ (wire (pts (xy 40.640 111.760) (xy 71.120 111.760)) (stroke (width 0) (type default)) (uuid "00e3b515-f7d0-5daf-8085-dfa296d313e2"))
+ (wire (pts (xy 40.640 140.970) (xy 40.640 160.020)) (stroke (width 0) (type default)) (uuid "5c403d69-138f-5693-a217-2097060b6409"))
+ (wire (pts (xy 40.640 160.020) (xy 71.120 160.020)) (stroke (width 0) (type default)) (uuid "c0e8363d-894b-5c9f-81bd-b4671a7a8f9d"))
+ (wire (pts (xy 71.120 111.760) (xy 71.120 119.380)) (stroke (width 0) (type default)) (uuid "e602f8c3-21fa-58ea-bd76-d85d316eab0d"))
+ (wire (pts (xy 71.120 111.760) (xy 93.980 111.760)) (stroke (width 0) (type default)) (uuid "45da64ae-8733-5ff4-acbb-f736ba0f3da5"))
+ (junction (at 71.120 111.760) (diameter 0) (color 0 0 0 0) (uuid "f63699f9-dbe6-5144-b564-929b23c671f8"))
+ (wire (pts (xy 71.120 152.400) (xy 71.120 160.020)) (stroke (width 0) (type default)) (uuid "8a540ead-2f2d-505f-a77a-599ed8a30a4c"))
+ (wire (pts (xy 71.120 160.020) (xy 147.320 160.020)) (stroke (width 0) (type default)) (uuid "8c1d5303-3356-5471-b59e-dc419b73c119"))
+ (junction (at 71.120 160.020) (diameter 0) (color 0 0 0 0) (uuid "3ca59baf-34df-5f9c-933b-34c605519422"))
+ (wire (pts (xy 104.140 111.760) (xy 123.190 111.760)) (stroke (width 0) (type default)) (uuid "416ede34-bf8d-5834-a420-084efc638c09"))
+ (wire (pts (xy 135.890 111.760) (xy 158.750 111.760)) (stroke (width 0) (type default)) (uuid "0b1d2fae-ab71-574d-a810-ad9c98671834"))
+ (wire (pts (xy 190.500 111.760) (xy 190.500 116.840)) (stroke (width 0) (type default)) (uuid "0eccb245-4f2a-5eee-93e4-862c126abd65"))
+ (wire (pts (xy 190.500 111.760) (xy 205.740 111.760)) (stroke (width 0) (type default)) (uuid "ea5605a1-d8d5-5b44-ad79-ca4ff4fb5577"))
+ (junction (at 190.500 111.760) (diameter 0) (color 0 0 0 0) (uuid "f40d106d-99eb-5e7a-aeed-ed74460c7fe9"))
+ (wire (pts (xy 190.500 127.000) (xy 190.500 132.080)) (stroke (width 0) (type default)) (uuid "43c367de-1ab1-512b-b547-ce4f4e511d50"))
+ (wire (pts (xy 171.450 111.760) (xy 190.500 111.760)) (stroke (width 0) (type default)) (uuid "c8ff9f49-ee54-5371-a622-3f322a440d1f"))
+ (wire (pts (xy 171.450 114.300) (xy 180.340 114.300)) (stroke (width 0) (type default)) (uuid "86a725bd-da92-5c6d-9e2d-080b15aabcb8"))
+ (wire (pts (xy 180.340 114.300) (xy 180.340 132.080)) (stroke (width 0) (type default)) (uuid "3a4e50d4-66e9-5e01-beb9-e4cc53344a50"))
+ (wire (pts (xy 180.340 132.080) (xy 190.500 132.080)) (stroke (width 0) (type default)) (uuid "e98a07e5-9bcd-5808-9a4e-a4dd9d2c96b1"))
+ (wire (pts (xy 231.140 132.080) (xy 231.140 144.780)) (stroke (width 0) (type default)) (uuid "14df31df-9808-5fb6-95d9-e1daadcf49cc"))
+ (wire (pts (xy 231.140 132.080) (xy 242.570 132.080)) (stroke (width 0) (type default)) (uuid "96d4c57a-39d3-5f2b-8fae-12adbf6b87b3"))
+ (junction (at 231.140 132.080) (diameter 0) (color 0 0 0 0) (uuid "532018bb-ba1f-5b34-bb4c-3a31db578dce"))
+ (wire (pts (xy 231.140 111.760) (xy 231.140 132.080)) (stroke (width 0) (type default)) (uuid "e190d6be-121f-5241-99a6-b1bd9c5efe40"))
+ (wire (pts (xy 215.900 111.760) (xy 231.140 111.760)) (stroke (width 0) (type default)) (uuid "be62d0a9-cd3c-5e63-91e8-10be79141f1d"))
+ (wire (pts (xy 255.270 134.620) (xy 261.620 134.620)) (stroke (width 0) (type default)) (uuid "dd71b82f-ab16-5543-afb5-c3d6f7ec32a2"))
+ (wire (pts (xy 261.620 134.620) (xy 261.620 160.020)) (stroke (width 0) (type default)) (uuid "7fa4e852-8808-576d-935d-d20074dd5690"))
+ (wire (pts (xy 147.320 160.020) (xy 261.620 160.020)) (stroke (width 0) (type default)) (uuid "64f028fb-5578-5894-83f3-0f61e2f1bc1c"))
+ (junction (at 147.320 160.020) (diameter 0) (color 0 0 0 0) (uuid "9f531fbe-93a3-5637-90d0-7f9224d4f7fa"))
+ (wire (pts (xy 147.320 144.780) (xy 147.320 147.320)) (stroke (width 0) (type default)) (uuid "b49c62f6-e9bf-52e5-a241-c76bda2987af"))
+ (wire (pts (xy 147.320 144.780) (xy 165.100 144.780)) (stroke (width 0) (type default)) (uuid "2c1edcd2-8a16-5330-b534-4380f46fe3ee"))
+ (junction (at 147.320 144.780) (diameter 0) (color 0 0 0 0) (uuid "809a162f-b531-5c4c-bf76-425dba886e0e"))
+ (wire (pts (xy 147.320 157.480) (xy 147.320 160.020)) (stroke (width 0) (type default)) (uuid "6c2d2d8d-a6de-5590-b82e-87206b554959"))
+ (wire (pts (xy 113.030 144.780) (xy 147.320 144.780)) (stroke (width 0) (type default)) (uuid "ee916a20-5e19-59a3-899b-4fed27f5fc85"))
+ (wire (pts (xy 165.100 144.780) (xy 165.100 152.400)) (stroke (width 0) (type default)) (uuid "8764feeb-e9d5-564b-979d-ab67f7ca07ec"))
+ (wire (pts (xy 165.100 144.780) (xy 180.340 144.780)) (stroke (width 0) (type default)) (uuid "7288a594-97fa-5922-9bc2-70cebba49fae"))
+ (junction (at 165.100 144.780) (diameter 0) (color 0 0 0 0) (uuid "74bc2761-2a95-5fb9-af4c-a63f5ca45385"))
+ (wire (pts (xy 190.500 144.780) (xy 208.280 144.780)) (stroke (width 0) (type default)) (uuid "9d05af0f-eb87-597c-b880-9e9df4f5f55f"))
+ (wire (pts (xy 218.440 144.780) (xy 231.140 144.780)) (stroke (width 0) (type default)) (uuid "43eb24a9-ea96-5296-8142-f51ece9d478a"))
+ (wire (pts (xy 255.270 132.080) (xy 271.780 132.080)) (stroke (width 0) (type default)) (uuid "255e7198-033b-5fbe-a645-de4bd72f37df"))
+ (wire (pts (xy 271.780 132.080) (xy 271.780 152.400)) (stroke (width 0) (type default)) (uuid "f45c2acf-e33c-5f16-a12c-0c3e052703ba"))
+ (wire (pts (xy 165.100 152.400) (xy 271.780 152.400)) (stroke (width 0) (type default)) (uuid "78d630cc-b492-515b-a28d-53e417c82691"))
+ (wire (pts (xy 39.370 58.420) (xy 45.720 58.420)) (stroke (width 0) (type default)) (uuid "e8ab52a2-d578-52b9-a3c5-5566981b7d65"))
+ (wire (pts (xy 247.650 58.420) (xy 254.000 58.420)) (stroke (width 0) (type default)) (uuid "e8c7e782-2fcc-5123-9324-ac007d7ad923"))
+ (wire (pts (xy 93.980 144.780) (xy 100.330 144.780)) (stroke (width 0) (type default)) (uuid "8f9f9adc-1f49-5d2b-ad12-d326dd233be8"))
+ (global_label "HV" (shape passive) (at 39.370 58.420 180) (effects (font (size 1.3 1.3)) (justify right)) (uuid "3f93b2ad-27a4-561c-97ba-243c63e61105"))
+ (global_label "CTL" (shape passive) (at 40.640 111.760 180) (effects (font (size 1.3 1.3)) (justify right)) (uuid "a099a3ca-ce46-5a78-b9b0-9e0e2c05e3df"))
+ (global_label "GND" (shape passive) (at 261.620 160.020 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "df82f944-d5c7-5f29-8957-7233c0f1eb83"))
+ (label "BIAS"  (at 67.310 58.420 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "b143c552-882f-5468-b8e1-993037684af2"))
+ (label "COMP"  (at 71.120 135.890 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "75a47fad-ac0a-5c34-9d51-88ec710b6a19"))
+ (global_label "5V" (shape passive) (at 93.980 144.780 180) (effects (font (size 1.3 1.3)) (justify right)) (uuid "d4fc798c-bc34-5535-b6d2-48dd653d290e"))
+ (global_label "VS" (shape passive) (at 132.080 45.720 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "9f1f9237-45be-5c54-91cc-03725c54f27a"))
+ (label "REG"  (at 110.490 111.760 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "cb54eaf1-6d0c-504b-b7bd-077f1d7d766a"))
+ (label "REF"  (at 215.900 152.400 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "4d18bee7-25e7-569b-8191-ceb4896d260d"))
+ (global_label "GND" (shape passive) (at 124.460 86.360 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "711fadf5-2a9a-5c7d-bcb0-d8ba71d7733b"))
+ (label "DRIVE"  (at 143.510 111.760 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "9bc924e3-9a29-5101-ba9f-d29bbd832a1b"))
+ (label "OVP"  (at 177.800 58.420 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "75afd4be-1bea-556d-9447-29b15304214a"))
+ (label "ERR"  (at 177.800 111.760 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "f5583459-0133-5356-8701-fd3433bc142b"))
+ (global_label "12V" (shape passive) (at 190.500 132.080 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "440cfcdf-0520-532d-9ac5-a9170bdea7ce"))
+ (label "PHASE"  (at 195.580 144.780 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "0ab2cdda-e9a8-5397-b803-3606d65f424c"))
+ (label "OV"  (at 218.440 58.420 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "c2365c03-ef92-5d88-9ff8-df59be481e9a"))
+ (label "LOOP"  (at 219.710 111.760 0) (effects (font (size 1.15 1.15)) (justify left bottom)) (uuid "eb76f2a1-66ad-5984-8d21-1a08bdda800a"))
+ (global_label "12V" (shape passive) (at 254.000 58.420 0) (effects (font (size 1.3 1.3)) (justify left)) (uuid "bf56f4e4-6595-5de6-84ee-fd7dd3b388ca"))
+ (embedded_fonts no)
+ (no_connect (at 135.890 114.300) (uuid "ce2c0f0a-e15a-5353-9a9a-8dd4eb2097ea"))
+ (no_connect (at 113.030 147.320) (uuid "a2dc6133-29d6-564e-8b7e-83add73aad1f"))
+ (no_connect (at 207.010 60.960) (uuid "000e1a37-08ad-53a6-b436-39bed597e092"))
+ (no_connect (at 234.950 60.960) (uuid "cd5a4388-bdc3-508d-b7de-e8890b00e2db"))
+)

@@ -1,0 +1,158 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "2b2305b0-23a7-59ba-9dbe-0fea4c590c54")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Coffee outlet lighting") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_2P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_2P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_2P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_2P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "14    Coffee outlet lighting" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "3b1d1bba-5c6e-511f-8ea3-a83a4de26506"))
+ (text "X14    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "0e4a5c26-83f1-57c0-8ecf-12630ef4a21f"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_2P")
+		(at 241.300 86.360 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "fc9eee95-bcf5-54d0-bc3b-19617fb780bb")
+		(property "Reference" "X14" (at 241.300 81.280 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Coffee outlet lighting" (at 241.300 93.980 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_02_Reverse" (at 241.300 86.360 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 241.300 86.360 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "37699367-dde6-5df5-96bb-f7194cf69232"))
+		(pin "2" (uuid "4126ada3-3470-56e6-928e-f4089ebdae74"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/bff3111d-fe9e-52b8-b8f5-e6521c5a7c95" (reference "X14") (unit 1))))
+	)
+ (no_connect (at 236.220 86.360) (uuid "25bd8a8a-44a6-5ea3-9324-b8da7141e094"))
+ (no_connect (at 236.220 88.900) (uuid "fb8cf08e-4b5c-5d27-8bef-1c58956594ee"))
+ (embedded_fonts no)
+)

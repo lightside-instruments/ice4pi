@@ -1,0 +1,22 @@
+(version 1)
+
+# Layout review targets for a mains-referenced prototype, not an insulation rating.
+(rule "High voltage bus and switching"
+ (condition "A.hasNetclass('Rectified')")
+ (constraint clearance (min 3mm))
+ (constraint creepage (min 3mm))
+ (constraint edge_clearance (min 2mm)))
+
+(rule "AC input and bridge"
+ (condition "A.hasNetclass('Line')")
+ (constraint clearance (min 3mm))
+ (constraint creepage (min 3mm))
+ (constraint edge_clearance (min 2mm))
+ (constraint track_width (min 1mm)))
+
+(rule "Earth to live circuits"
+ (condition "A.hasNetclass('Earth')")
+ (constraint clearance (min 6mm))
+ (constraint creepage (min 6mm))
+ (constraint edge_clearance (min 2mm))
+ (constraint track_width (min 1.4mm)))

@@ -1,0 +1,15 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "0a2b7d7b-00f8-5e9e-a6ed-f57f8e42c4dc")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Grinder current amplifier") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "11    Grinder current amplifier" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "6fd7e96c-7456-5e2f-b5b1-a660de52103d"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "73485568-0c6d-55cc-a379-a1cea181e099"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (embedded_fonts no)
+)

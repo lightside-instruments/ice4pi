@@ -1,0 +1,251 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "46499718-65f5-565e-8fd9-6966161b946d")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Brew motor bridge") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_5P_gapped"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_5P_gapped"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_5P_gapped_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -11.43)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -10.16)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_5P_gapped_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "7"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "12    Brew motor bridge" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "da4ee9ff-0512-5c34-9c07-7ba5a138c532"))
+ (text "X9    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "3d16eeaf-c3df-533f-b2d3-d04d82dafc30"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_5P_gapped")
+		(at 248.920 83.820 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "2a848f1a-9553-5b70-843c-e9ac01d38f9f")
+		(property "Reference" "X9" (at 248.920 78.740 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Brew drive, door and tray switches" (at 248.920 99.060 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_07_Reverse_NoPins2_6" (at 248.920 83.820 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 248.920 83.820 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "6e5a1245-0549-59a0-b7d9-ba7ee0a96090"))
+		(pin "3" (uuid "89836c20-5fc2-5c0b-b3a0-2e53236716f4"))
+		(pin "4" (uuid "2e68f0e6-2df5-5e55-991b-c3508d4fa829"))
+		(pin "5" (uuid "cd11c180-f54c-5662-ae29-a3e4f2327a2d"))
+		(pin "7" (uuid "b04aac2e-fc97-5f15-83e9-77a4fac33e73"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/85b6fe03-0f06-5ce7-b672-bf2ef9348a9d" (reference "X9") (unit 1))))
+	)
+ (no_connect (at 243.840 83.820) (uuid "0e0a3025-a8bb-5aaf-8437-07c5e6db7f61"))
+ (no_connect (at 243.840 86.360) (uuid "16108917-87eb-5909-a4ec-125ff17a5c0f"))
+ (no_connect (at 243.840 88.900) (uuid "b8455d0c-d424-5c65-89d7-f40b2ae4c6b4"))
+ (no_connect (at 243.840 91.440) (uuid "130075ad-e001-5efb-bc3c-6df10724beff"))
+ (no_connect (at 243.840 93.980) (uuid "5a4615fa-3ca6-5d0a-ac16-28386d923d89"))
+ (embedded_fonts no)
+)

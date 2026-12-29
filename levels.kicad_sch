@@ -1,0 +1,539 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "8c1f8a0b-1e4e-5da4-b187-41e9ab376bee")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Tank and tray sensors") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_2P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_2P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_2P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_2P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ice4pi:EQ6_3P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_3P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_3P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_3P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ice4pi:EQ6_4P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_4P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_4P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_4P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "18    Tank and tray sensors" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "80ad340b-b117-560f-a57d-39340c8478ff"))
+ (text "X11  X21  X22    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "809fb309-28f8-558f-986d-e5f98d1f30e5"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_4P")
+		(at 35.560 66.040 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "e87ae6a0-15a9-5124-8e7a-055d1ee2fe05")
+		(property "Reference" "X11" (at 35.560 60.960 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Water tank reed switches" (at 35.560 78.740 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_04" (at 35.560 66.040 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 35.560 66.040 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "8b5cf1af-8267-5423-b7e6-ca44d79c4f73"))
+		(pin "2" (uuid "79444c08-c4ea-5732-a443-5f774743efd5"))
+		(pin "3" (uuid "fca60d50-a11e-575e-b04b-2079ec211cf4"))
+		(pin "4" (uuid "c6ec9e49-1f7f-53fb-910f-9f7a53520727"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/05821120-a2a1-5d9d-bed9-29fc9f840126" (reference "X11") (unit 1))))
+	)
+ (no_connect (at 40.640 66.040) (uuid "5c9d1348-0e22-504b-9093-d37c13e9cc8f"))
+ (no_connect (at 40.640 68.580) (uuid "783a5aac-1eb9-50c2-bbb8-3a8819ccd69b"))
+ (no_connect (at 40.640 71.120) (uuid "24aff3ed-6a71-543f-a90b-c84d62b56bc7"))
+ (no_connect (at 40.640 73.660) (uuid "4fdffb02-5498-53a5-9f67-f485131cc716"))
+ (symbol
+		(lib_id "ice4pi:EQ6_2P")
+		(at 33.020 132.080 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "a604d0e4-ada9-5cd6-9b28-5a03eb539afe")
+		(property "Reference" "X21" (at 33.020 127.000 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Ground coffee switch (tentative)" (at 33.020 139.700 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_02_Reverse" (at 33.020 132.080 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 33.020 132.080 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "3245b2de-43ff-5937-b75d-f18e961149fb"))
+		(pin "2" (uuid "04438609-9abc-52b0-a696-f6b8cee72815"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/05821120-a2a1-5d9d-bed9-29fc9f840126" (reference "X21") (unit 1))))
+	)
+ (no_connect (at 38.100 132.080) (uuid "9f5fbbd8-abd0-5f60-99ea-fa3a923faf01"))
+ (no_connect (at 38.100 134.620) (uuid "8bb6b525-07fa-5cc0-9bfb-6696f57914b2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_3P")
+		(at 160.020 134.620 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "82e09f41-677f-51a5-b6b7-824c02e26413")
+		(property "Reference" "X22" (at 160.020 129.540 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Drip tray level sensor" (at 160.020 144.780 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_03" (at 160.020 134.620 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 160.020 134.620 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "6304ccb2-10fb-5ffd-9178-6b5274978778"))
+		(pin "2" (uuid "0f059e70-8e3c-56ec-926e-e6435c7f93c1"))
+		(pin "3" (uuid "374ce39c-fa6a-550f-9f00-240e42f8c1dd"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/05821120-a2a1-5d9d-bed9-29fc9f840126" (reference "X22") (unit 1))))
+	)
+ (no_connect (at 165.100 134.620) (uuid "e93cf46a-3395-5232-be7e-8523dabd6ec8"))
+ (no_connect (at 165.100 137.160) (uuid "f0bd2d92-09e7-596b-9eb0-efa7348441a3"))
+ (no_connect (at 165.100 139.700) (uuid "58b9c2b3-f61c-58d3-803e-19607634084b"))
+ (embedded_fonts no)
+)

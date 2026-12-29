@@ -1,0 +1,158 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "76f234a3-f129-5213-98f0-3d77887f1e8b")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Pump and heater") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_2P_gapped"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_2P_gapped"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_2P_gapped_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -3.81)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_2P_gapped_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "09    Pump and heater" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "073dc4fd-b595-501c-9b97-93b26488a04c"))
+ (text "X10    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "5dd25547-8dd1-5051-a1f4-2101e1b6a232"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_2P_gapped")
+		(at 251.460 63.500 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "255abcb4-ac59-59ff-88cd-1460bd2aa152")
+		(property "Reference" "X10" (at 251.460 58.420 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Water pump" (at 251.460 71.120 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_03_NoPin2" (at 251.460 63.500 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 251.460 63.500 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "adb0fbd1-6fbe-52d1-92d4-c3910f01fc55"))
+		(pin "3" (uuid "6e04d2d6-895c-5a7f-a69a-ccf01ed4f57b"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/526ce022-3dd2-55c2-9386-986c365c6fac" (reference "X10") (unit 1))))
+	)
+ (no_connect (at 246.380 63.500) (uuid "4d7d835b-7222-59d3-8c87-a9050ea6da77"))
+ (no_connect (at 246.380 66.040) (uuid "cf041789-34ff-5f37-8f95-b52b321568c7"))
+ (embedded_fonts no)
+)

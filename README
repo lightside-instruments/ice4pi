@@ -2,9 +2,11 @@ coffeemachine4pi is an open hardware project to control
 a Siemens EQ.6 series 300 coffee machine with a
 Raspberry Pi Zero.
 
-The initial release coffeemachine4pi-0.1 includes KiCad
-schematic and PCB design files for mechanical fit checks
-only. Do not power the board.
+The coffeemachine4pi-0.2 release includes KiCad schematic
+and PCB design files for the Raspberry Pi Zero supply.
+For review by skilled technicians at their own risk.
+The Pi is mains referenced. Do not fabricate or power
+the board.
 
 The project is published by Lightside Instruments AS
 under TAPR Open Hardware License. Read the LICENSE file

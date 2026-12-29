@@ -1,0 +1,15 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "f3aba273-f7e1-5341-a0da-8c5419105ea7")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Relay latch") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "04    Relay latch" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "2679d201-f11c-5224-b601-8167ee0da7db"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "924913a8-885c-5a52-b215-9ee25a8a23c6"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (embedded_fonts no)
+)

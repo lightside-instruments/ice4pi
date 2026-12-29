@@ -1,0 +1,43 @@
+Comment,Designator,Footprint,JLCPCB Part #
+470uF 25V,C3,Capacitor_THT:CP_Radial_D10.0mm_P5.00mm,C108865
+22uF 400V,C5,Capacitor_THT:CP_Radial_D12.5mm_P5.00mm,C473194
+22nF Y2 250VAC,"C9,C10",Capacitor_THT:C_Rect_L18.0mm_W6.0mm_P15.00mm_FKS3_FKP3,C117676
+220uF 25V,C13,Capacitor_THT:CP_Radial_D8.0mm_P3.50mm,C1589809
+470nF X2 275VAC,C20,Capacitor_THT:C_Rect_L18.0mm_W9.0mm_P15.00mm_FKS3_FKP3,C22371566
+47uF 35V,C24,Capacitor_THT:CP_Radial_D5.0mm_P2.00mm,C432317
+220nF X2 310VAC,C44,Capacitor_THT:C_Rect_L18.0mm_W7.0mm_P15.00mm_FKS3_FKP3,C20623470
+Capacitance unknown - C55,C55,Capacitor_SMD:C_0603_1608Metric,
+Capacitance unknown - C56,C56,Capacitor_SMD:C_0603_1608Metric,
+Capacitance unknown - C58,C58,Capacitor_SMD:C_1206_3216Metric,
+1nF,C60,Capacitor_SMD:C_1206_3216Metric,C107191
+100nF,C62,Capacitor_SMD:C_0603_1608Metric,C14663
+1nF,C63,Capacitor_SMD:C_0603_1608Metric,C1588
+BZX84-C4V3,D3,Package_TO_SOT_SMD:SOT-23,C130244
+BAS19LT1,"D4,D10",Package_TO_SOT_SMD:SOT-23,C68960
+4R2S type unknown,D5,Diode_SMD:D_SMC,
+GBU8K,D6,Diode_THT:Diode_Bridge_Vishay_GBU,C383156
+MBRS4201T3G,D8,Diode_SMD:D_SMC,C145187
+BZX84-B20,D9,Package_TO_SOT_SMD:SOT-23,C513227
+S3M,D19,Diode_SMD:D_SMB,C908420
+UM ultrafast 1000V 1A - exact part TBD,D20,Diode_SMD:D_SMB,
+1.5KE200A,D22,Diode_THT:D_DO-201_P15.24mm_Horizontal,C43839397
+TOP256YN,IC10,Package_TO_SOT_THT:PowerIntegrations_TO-220-7C,C84651
+12251220ANG0S115001,J2,ice4pi:PinHeader_2x20_P2.54mm_Vertical_1_04mm,C429965
+RN214-2.5/02 2x3.3mH,L1,ice4pi:Choke_Schaffner_RN214-2.5-02,C3211645
+BC856B,Q5,Package_TO_SOT_SMD:SOT-23,C5261078
+BC846B,Q8,Package_TO_SOT_SMD:SOT-23,C5381784
+6.8Ohm,R54,Resistor_SMD:R_0603_1608Metric,C23214
+07K300 MOV,R60,Varistor:RV_Disc_D7mm_W4mm_P5mm,C28756
+68Ohm,R68,Resistor_SMD:R_0603_1608Metric,C27592
+680Ohm,R69,Resistor_SMD:R_0603_1608Metric,C23228
+2.7kOhm,R70,Resistor_SMD:R_0603_1608Metric,C13167
+220Ohm,R71,Resistor_SMD:R_0603_1608Metric,C22962
+1kOhm,R85,Resistor_SMD:R_0603_1608Metric,C21190
+56Ohm,"R86,R87",Resistor_SMD:R_1206_3216Metric,C54921515
+20kOhm,R102,Resistor_SMD:R_0603_1608Metric,C4184
+2MOhm,"R103,R104",Resistor_SMD:R_1206_3216Metric,C2907380
+5.11kOhm,R105,Resistor_SMD:R_0603_1608Metric,C209165
+NTC 16Ohm,R130,Varistor:RV_Disc_D9mm_W4mm_P5mm,
+7796000553 B,TR1,ice4pi:Transformer_3plus2_P5mm_Row10mm,
+4-contact mains and heater connector,X13,ice4pi:Connector_4Pin_Staggered_P5mm,
+6.3 x 0.8 mm earth tab,X17,ice4pi:Tab_6.3x0.8mm_P5mm_Peg,

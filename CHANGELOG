@@ -1,4 +1,17 @@
-coffeemachine4pi (0.1) UNRELEASED; urgency=medium
+coffeemachine4pi (0.2) trixie; urgency=medium
+
+  * Modify the design to power a Raspberry Pi Zero continuously.
+    Retain appliance connectors and reserve sheets for future functions.
+  * Route the four-layer supply and add TF1 as a copper net tie.
+  * Add Pi mounting holes, component models, placement records version to silkscreen.
+  * Use standard KiCad footprints for the 0603 parts, film capacitors
+    and bridge. Consolidate edge contacts and rename local footprints.
+  * Add mains spacing rules. Keep all 23 clearance and 12 creepage
+    findings visible. For design review only. Do not fabricate or power.
+
+ -- Vladimir Vassilev <vladimir@lightside-instruments.com>  Tue, 29 Dec 2026 04:16:42 +0100
+
+coffeemachine4pi (0.1) trixie; urgency=medium
 
   * Initial mechanical fit check for the Siemens EQ.6 series 300.
   * Retain the ice4pi Raspberry Pi header placement and signal labels.

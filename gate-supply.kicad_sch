@@ -1,0 +1,15 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "0bacef91-4701-593b-9c2f-16d48a7b5518")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Triac gate supply") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "08    Triac gate supply" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "51331bb6-5f8e-59a5-a8f4-e4035f3ed623"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "58f64c91-a177-5406-9091-0e51210608aa"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (embedded_fonts no)
+)

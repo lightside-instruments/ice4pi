@@ -1,0 +1,189 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "10841e83-5b75-5fe2-99f7-86ef1381f9d3")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Brew position and interlocks") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_3P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_3P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_3P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_3P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "15    Brew position and interlocks" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "6651f18d-23c6-5a4c-9a11-65f7f2434371"))
+ (text "X4    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "407d6992-49cb-5241-a4c2-98a9327282d3"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_3P")
+		(at 35.560 68.580 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "9799d7e9-48e7-532b-b4e3-dc497a0de404")
+		(property "Reference" "X4" (at 35.560 63.500 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Brew position switches" (at 35.560 78.740 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_03" (at 35.560 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 35.560 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "9eaea078-0c03-5d7a-9bab-9336419ff80f"))
+		(pin "2" (uuid "4c1a04ca-e7c6-58f9-87a8-0a947b6b366b"))
+		(pin "3" (uuid "1d42a96f-a0fc-5e00-bb21-fbb63fb48500"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/569bfa4b-35e3-505d-a0e8-6580a910530a" (reference "X4") (unit 1))))
+	)
+ (no_connect (at 40.640 68.580) (uuid "04a53318-7cd9-5eda-8ff8-9329b0078918"))
+ (no_connect (at 40.640 71.120) (uuid "c2dabaae-b500-5423-b631-846bc4eadcb1"))
+ (no_connect (at 40.640 73.660) (uuid "7c14cc6a-c1ef-5882-ba27-2b42337dd7e0"))
+ (embedded_fonts no)
+)

@@ -1,0 +1,282 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "10073ada-82ad-5af1-9695-64c544554ef7")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Front panel") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_6P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_6P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_6P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -13.97)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -10.16)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -12.7)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_6P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -12.7 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "6"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "19    Front panel" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "83fd9896-35bf-59ca-8294-a728529c6232"))
+ (text "X1    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "b7040299-583d-54eb-ba25-78c243c812db"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_6P")
+		(at 38.100 73.660 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "6204bc71-d817-587c-b83f-637bb587d841")
+		(property "Reference" "X1" (at 38.100 68.580 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Controls and display" (at 38.100 91.440 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_06" (at 38.100 73.660 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 38.100 73.660 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "bcb60643-debc-5538-b3d4-db5846663fef"))
+		(pin "2" (uuid "73a31fe5-2b12-559d-9b11-cb538fef353f"))
+		(pin "3" (uuid "02669544-ffe0-5a70-9464-d622e861a1c5"))
+		(pin "4" (uuid "25295c46-1892-537a-b075-27e50da2624f"))
+		(pin "5" (uuid "3fc8715b-1104-5f87-9ca5-19e888f2b116"))
+		(pin "6" (uuid "7137ad83-05b3-5c50-a15f-b211d908370e"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/c4032972-82be-5a22-9034-47f65abe1865" (reference "X1") (unit 1))))
+	)
+ (no_connect (at 43.180 73.660) (uuid "ba154138-9f91-515e-8d43-520633efb15b"))
+ (no_connect (at 43.180 76.200) (uuid "c1ce62cf-20f7-52ea-84f0-993a45fad409"))
+ (no_connect (at 43.180 78.740) (uuid "13eb8297-1d9a-566d-9e31-763efc36383c"))
+ (no_connect (at 43.180 81.280) (uuid "ecb327ed-688d-5c86-870f-bc88e0ce0d2c"))
+ (no_connect (at 43.180 83.820) (uuid "6e5c5608-4acb-5005-8c8c-c1701ebc7256"))
+ (no_connect (at 43.180 86.360) (uuid "0f425f01-62fb-5da9-b19d-728b157a3391"))
+ (embedded_fonts no)
+)

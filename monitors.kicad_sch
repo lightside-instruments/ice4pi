@@ -1,0 +1,15 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "e4846cc3-295f-5dde-9c98-d41d23b0389a")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Line and pump sensing") (company "coffeemachine4pi"))
+ (lib_symbols
+
+ )
+ (text "07    Line and pump sensing" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "bccec95d-6e28-5bb3-b563-f06bffbe79c1"))
+ (text "Reserved" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "bdb18cbb-4865-5b52-834b-425b2dcd39f1"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (embedded_fonts no)
+)

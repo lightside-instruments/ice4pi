@@ -1,0 +1,426 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "e7513c3e-fea3-5700-aa0a-39bd00ef67d5")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Temperature and flow") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_3P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_3P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_3P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -6.35)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_3P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+		(symbol "ice4pi:EQ6_5P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_5P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_5P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -11.43)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -10.16)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_5P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -10.16 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "5"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "17    Temperature and flow" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "18b89bad-e880-5bcd-81c5-130bfb2e4024"))
+ (text "X6  X8    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "bfacdd9c-fb32-5a13-87e4-9bcfc9469d4e"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_5P")
+		(at 35.560 68.580 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "8cf9c206-bb85-557f-af10-e75666c87d2d")
+		(property "Reference" "X6" (at 35.560 63.500 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Heater temperature sensors" (at 35.560 83.820 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_05" (at 35.560 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 35.560 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "20931e2f-64ca-5f94-8a2c-f8532f575e12"))
+		(pin "2" (uuid "60e93d94-5c7b-5e44-ab89-1243ff42c777"))
+		(pin "3" (uuid "c2e11dc6-860f-5383-a473-ea66750fb0db"))
+		(pin "4" (uuid "45710d1a-14cd-5a25-b8ec-5ee44f7022c9"))
+		(pin "5" (uuid "8995fa52-f6f4-5bb9-b392-6c85d82694dd"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/bc5fea9f-3bb8-54b1-a264-12e56023ed4b" (reference "X6") (unit 1))))
+	)
+ (no_connect (at 40.640 68.580) (uuid "df772d30-1945-559a-8c62-cf34b28a4685"))
+ (no_connect (at 40.640 71.120) (uuid "151c4a84-e388-51e6-b85d-86dfba8bf501"))
+ (no_connect (at 40.640 73.660) (uuid "3cfb8738-704d-5731-93df-9d6bf2d63351"))
+ (no_connect (at 40.640 76.200) (uuid "b0cf843b-0470-526d-a2b4-7f7a16bb5b59"))
+ (no_connect (at 40.640 78.740) (uuid "e9149d52-8fbb-5942-8792-cd5a28a2594c"))
+ (symbol
+		(lib_id "ice4pi:EQ6_3P")
+		(at 35.560 134.620 0) (mirror y)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "68c71da8-61e7-5425-98a0-bd4bbf6adcc8")
+		(property "Reference" "X8" (at 35.560 129.540 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Flowmeter" (at 35.560 144.780 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_03" (at 35.560 134.620 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 35.560 134.620 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "831a75e6-3ee5-58fd-8718-ba68d234998a"))
+		(pin "2" (uuid "6db7ec20-656b-55cd-a2bd-80e990adc0d7"))
+		(pin "3" (uuid "64961368-8ec0-58b3-8fbc-144d439c151f"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/bc5fea9f-3bb8-54b1-a264-12e56023ed4b" (reference "X8") (unit 1))))
+	)
+ (no_connect (at 40.640 134.620) (uuid "c621227f-9c0a-53b4-922a-5411218bcc8e"))
+ (no_connect (at 40.640 137.160) (uuid "02fd7134-eac1-5da6-8079-bcd6349183f7"))
+ (no_connect (at 40.640 139.700) (uuid "3b1f6b7a-4e6b-5d1b-a608-2bf3acedc6f6"))
+ (embedded_fonts no)
+)

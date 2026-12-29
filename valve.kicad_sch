@@ -1,0 +1,220 @@
+(kicad_sch
+ (version 20250114)
+ (generator "eeschema")
+ (generator_version "9.0")
+ (uuid "102a0fd1-ff6f-59b1-be9c-56531199993c")
+ (paper "A4")
+ (title_block (rev "0.2") (title "Ceramic valve") (company "coffeemachine4pi"))
+ (lib_symbols
+		(symbol "ice4pi:EQ6_4P"
+			(pin_names
+				(offset 1.016)
+				(hide yes)
+			)
+			(exclude_from_sim no)
+			(in_bom yes)
+			(on_board yes)
+			(property "Reference" "X"
+				(at 3.81 2.54 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Value" "EQ6_4P"
+				(at 3.81 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(justify left)
+				)
+			)
+			(property "Footprint" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Datasheet" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(property "Description" ""
+				(at 0 0 0)
+				(effects
+					(font
+						(size 1.27 1.27)
+					)
+					(hide yes)
+				)
+			)
+			(symbol "EQ6_4P_0_1"
+				(rectangle
+					(start -1.27 1.27)
+					(end 1.27 -8.89)
+					(stroke
+						(width 0.254)
+						(type solid)
+					)
+					(fill
+						(type background)
+					)
+				)
+				(circle
+					(center 0 0)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -2.54)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -5.08)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+				(circle
+					(center 0 -7.62)
+					(radius 0.508)
+					(stroke
+						(width 0.2032)
+						(type solid)
+					)
+					(fill
+						(type none)
+					)
+				)
+			)
+			(symbol "EQ6_4P_1_1"
+				(pin passive line
+					(at -5.08 0 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "1"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -2.54 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "2"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -5.08 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "3"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+				(pin passive line
+					(at -5.08 -7.62 0)
+					(length 3.81)
+					(name "~"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+					(number "4"
+						(effects
+							(font
+								(size 1.143 1.143)
+							)
+						)
+					)
+				)
+			)
+			(embedded_fonts no)
+		)
+ )
+ (text "16    Ceramic valve" (exclude_from_sim no) (at 20.320 21.590 0) (effects (font (size 2.8 2.8) (bold yes)) (justify left)) (uuid "97929bba-256a-592d-ba9b-d82d8b3bbf67"))
+ (text "X16    /    Unconnected" (exclude_from_sim no) (at 20.320 29.210 0) (effects (font (size 1.55 1.55) ) (justify left)) (uuid "435ec26c-ce32-5c88-92bc-706407f09318"))
+ (polyline (pts (xy 20.320 34.290) (xy 274.320 34.290)) (stroke (width 0.35) (type solid) (color 80 125 139 1)) (fill (type none)) (uuid "62ad1202-c078-56fa-879a-a8359258c6c2"))
+ (symbol
+		(lib_id "ice4pi:EQ6_4P")
+		(at 246.380 68.580 0)
+		(unit 1)
+		(exclude_from_sim no) (in_bom yes) (on_board yes) (dnp no)
+		(uuid "3b2b4ff6-b96d-58db-b6ff-cc7caa58eaa9")
+		(property "Reference" "X16" (at 246.380 63.500 0) (effects (font (size 1.5 1.5))  ))
+		(property "Value" "Ceramic valve drive and feedback" (at 246.380 81.280 0) (effects (font (size 1.25 1.25))  ))
+		(property "Footprint" "ice4pi:EdgeContact_P2.5mm_04" (at 246.380 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(property "Datasheet" "" (at 246.380 68.580 0) (effects (font (size 1.25 1.25))  (hide yes)))
+		(pin "1" (uuid "d7a7ee4e-f69c-5b54-8e7a-44d55ee185cc"))
+		(pin "2" (uuid "57738383-a221-5ff4-bd4d-dbc232a5581b"))
+		(pin "3" (uuid "32ad7459-bce4-522b-98c1-3d4ca0102e04"))
+		(pin "4" (uuid "7df031f0-0da0-520d-a316-efb7382fc6aa"))
+		(instances (project "ice4pi" (path "/e63e39d7-6ac0-4ffd-8aa3-1841a4541b55/0519c8df-1659-5c29-99d7-62efbe97c6ed" (reference "X16") (unit 1))))
+	)
+ (no_connect (at 241.300 68.580) (uuid "16d62988-74ab-59eb-a8b1-d55450ad1662"))
+ (no_connect (at 241.300 71.120) (uuid "3946178d-fcdc-521d-b25f-03bdea4fd5a2"))
+ (no_connect (at 241.300 73.660) (uuid "5262d83e-0904-5dae-9444-3680b0700a0f"))
+ (no_connect (at 241.300 76.200) (uuid "13a6e197-1edf-53b5-bf65-04355db21a9a"))
+ (embedded_fonts no)
+)

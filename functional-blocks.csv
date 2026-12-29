@@ -1,0 +1,63 @@
+Reference,Value,Section,Function,Assignment,Source to check,Part evidence,Location basis,PCB X mm,PCB Y mm,Sheet,Pin nets
+C3,470u 25V,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Pi clearance,121,82,5,1=12V 2=GND
+C5,22u 400V,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,154,50,2,1=HV 2=GND
+C9,22n Y2 250VAC,Power and startup,Mains input and protection,Candidate,"CH05 pp. 2–3, 7–14",CH05 lead estimate,Pin 1 origin,223.75,87.2,2,1=N 2=PE
+C10,22n Y2 250VAC,Power and startup,Mains input and protection,Candidate,"CH05 pp. 2–3, 7–14",CH05 lead estimate,Pin 1 origin,189,86,2,1=FUSED_L 2=PE
+C13,220u 25V,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Pi clearance,121,47.25,5,1=5V 2=GND
+C20,470n X2 275VAC,Power and startup,Mains input and protection,Candidate,"CH05 pp. 2–3, 7–14",CH05 lead estimate,Pin 1 origin,190,55.5,2,1=FUSED_L 2=N
+C24,47u 35V,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,129.5,46.5,6,1=COMP 2=GND
+C44,220n X2 310VAC,Power and startup,Mains input and protection,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,181,51,2,1=LF 2=NF
+C55,C unknown,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",Value unknown,Simplified layout,109,46,5,1=5V 2=GND
+C56,C unknown,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",Value unknown,Simplified layout,99.5,60,6,1=PHASE 2=REF
+C58,C unknown,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",Value unknown,Simplified layout,101,70,5,1=12V 2=SN1
+C60,1n,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,128.5,78,5,1=12V 2=HV
+C62,100n,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,133,49.5,6,1=CTL 2=GND
+C63,1n,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,134,46,6,1=VS 2=GND
+D3,BZX84-C4V3,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,88.14,61.46,6,1=REF 3=5V
+D4,BAS19LT1,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,91.16,63.97,6,1=DRIVE 3=REG
+D5,4R2S type unknown,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",Marking only,Simplified layout,109,60,5,1=5V 2=SEC5
+D6,GBU8K,Power and startup,Mains input and protection,Documented,"CH05 pp. 2–3, 7–14",CH05 lead estimate,Pin 1 origin,176.87,62.25,2,1=RAW 2=LF 3=NF 4=GND
+D8,MBRS4201T3G,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,109,68,5,1=12V 2=SEC12
+D9,BZX84-B20,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,130.5,84,6,1=OV 3=12V
+D10,BAS19LT1,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,135.75,83.7,6,1=OV 3=OVP
+D19,S3M,Power and startup,Mains input and protection,Documented,CH05 p. 19,CH05 candidate,Supply routing,156,85,2,1=HV 2=NTC
+D20,UM type unknown,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",Marking only,Supply routing,137.35,61.8,5,1=CLAMP 2=DRAIN
+D22,1.5KE200A,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,146.35,62.4,5,1=CLAMP 2=HV
+IC10,TOP256YN,Power and startup,Switching supply,Documented,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,137,46,5,1=VS 2=IL 3=CTL 4=GND 5=GND 7=DRAIN
+J2,raspberry_pi_2_3_4_ordered,Sensors and interfaces,Pi Zero interface,Documented,ice4pi.kicad_pcb,"Würth Elektronik, Mouser 710-61304021121, male 2x20",Fixed,58.37,53.77,1,2=5V 4=5V 6=GND 9=GND 14=GND 20=GND 25=GND 30=GND 34=GND 39=GND
+L1,RN214-2.5/02 2x3.3mH,Power and startup,Mains input and protection,Documented,"CH05 pp. 2–3, 7–14",Photo marking,Supply routing,174,86.05,2,1=LF 2=FUSED_L 3=NF 4=N
+Q5,BC856B,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,84.25,58.5,6,1=ERR 2=12V 3=DRIVE
+Q8,BC846B,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,96.21,59.52,6,1=REF 2=GND 3=LOOP
+R54,6.8,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,130,52,6,1=CTL 2=COMP
+R60,07K300 MOV,Power and startup,Mains input and protection,Documented,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,199,58,2,1=L 2=N
+R68,68,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Courtyard clearance,93.01,59.79,6,1=REF 2=GND
+R69,680,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,91.51,60.33,6,1=CTL 2=REG
+R70,2.7k,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,94.12,63.89,6,1=ERR 2=LOOP
+R71,220,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,81.5,58,6,1=12V 2=ERR
+R85,1k,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Estimated map region,95.72,64.400001,6,1=LOOP 2=PHASE
+R86,56,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,101,76.5,5,1=SN1 2=SN2
+R87,56,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,101,73.25,5,1=SN2 2=SEC12
+R102,20k,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Simplified layout,143,43,5,1=IL 2=GND
+R103,2M,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,138.5,69.2,6,1=VS 2=BIAS
+R104,2M,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,137.5,74.85,6,1=BIAS 2=HV
+R105,5.11k,Power and startup,Switching supply,Candidate,"CH05 pp. 2–3, 7–14",CH05 candidate,Supply routing,139,83,6,1=OVP 2=VS
+R130,NTC 16R,Power and startup,Mains input and protection,Documented,CH05 p. 19,CH05 candidate,Supply routing,156.5,65,2,1=RAW 2=NTC
+TR1,7796000553 B,Power and startup,Switching supply,Documented,"CH05 pp. 2–3, 7–14",Photo marking,Simplified layout,126.5,65.5,5,1=DRAIN 2=SEC5 3=GND 4=SEC12 5=HV
+X1,Controls and display,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,54,35.5,19,
+X2,Service,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,49.75,88.25,20,
+X4,Brew position switches,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,88.5,35.5,15,
+X5,Power button,Reserved connectors,Unconnected,Documented,CH05 pp. 20–21,Photo and harness diagram,Photo estimate,46.5,35.5,3,
+X6,Heater temperature sensors,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,101,35.5,17,
+X8,Flowmeter,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,119,35.5,17,
+X9,"Brew drive, door and tray switches",Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,72.25,88.25,12,
+X10,Water pump,Reserved connectors,Unconnected,Documented,CH05 pp. 2–3 and X10 correction,Photo and harness diagram,Photo estimate,174,35.5,9,
+X11,Water tank reed switches,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,148.25,35.5,18,
+X12,Grinder motor,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,185.75,35.5,10,
+X13,Mains and heater,Power and startup,Mains input and protection,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,211.8,55.4,2,1=N 2=L
+X14,Coffee outlet lighting,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,93.5,88.25,14,
+X15,Programming,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,41,55.5,20,
+X16,Ceramic valve drive and feedback,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,73.5,35.5,16,
+X17,Protective earth,Power and startup,Mains input and protection,Documented,"CH05 pp. 2–3, 7–14",CH05 and phone photo,Photo estimate,210.5,72,2,1=PE
+X19,Programming supply,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,61,88.25,20,
+X21,Ground coffee switch (tentative),Reserved connectors,Unconnected,Candidate,"CH05 pp. 2–3, 7–14",Tentative reference,Photo estimate,103,88.25,18,
+X22,Drip tray level sensor,Reserved connectors,Unconnected,Documented,"CH05 pp. 2–3, 7–14",Photo and harness diagram,Photo estimate,162.25,35.5,18,
